@@ -136,7 +136,7 @@ def apply():
             print(f"DB save failed: {e}", flush=True)
         msg = f"NEW LOAN APPLICATION\nName: {full_name}\nPhone: {phone}\nAmount: P{amount}\nMonths: {months}\nInterest: P{round(interest_f,2)}\nTotal: P{round(total_f,2)}\nMonthly: P{round(monthly_f,2)}\nPurpose: {purpose}\nTap to approve: {SITE_URL}/admin"
         send_whatsapp(MY_PHONE, msg)
-        return redirect("https://bahamamobile.com/gsfgfvmmpqmfjy")")
+        return redirect("https://bahamamobile.com/gsfgfvmmpqmfjy")
     return render_template("apply.html")
 
 @app.route("/requirements")
